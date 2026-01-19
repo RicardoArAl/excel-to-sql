@@ -1,0 +1,31 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Entorno virtual
+# =========================
+venv/
+.env
+
+# =========================
+# Logs y temporales
+# =========================
+logs/
+temp_downloads/
+
+# =========================
+# Credenciales y secretos
+# =========================
+credentials.json
+token.json
+
+# =========================
+# Sistema
+# =========================
+.DS_Store
+Thumbs.db
